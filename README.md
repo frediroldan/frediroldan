@@ -53,6 +53,8 @@ Sou **Fredi Roldan**, profissional com sólida experiência em Tecnologia da Inf
   <img alt="Cucumber" title="Cucumber" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cucumber/cucumber-plain.svg" />&nbsp;
   <img alt="JUnit" title="JUnit" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" />&nbsp;
   <img alt="Postman" title="Postman" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" />&nbsp;
+  <img alt="K6" title="K6" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/k6/k6-original.svg" />&nbsp;
+  <img alt="JMeter" title="JMeter" width="32" src="https://cdn.simpleicons.org/apachejmeter" />&nbsp;
   <img alt="Jenkins" title="Jenkins" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" />&nbsp;
   <img alt="GitHub Actions" title="GitHub Actions" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" />&nbsp;
   <img alt="Git" title="Git" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />&nbsp;
