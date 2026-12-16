@@ -4,13 +4,13 @@
 
 Sou **Fredi Roldan**, profissional com sólida experiência em Tecnologia da Informação e atuação consolidada nos últimos anos em **Engenharia de Qualidade (Quality Engineering)**, com foco em automação de testes e garantia de qualidade ponta a ponta.
 
-- 🧪 **Automação de testes:** forte experiência em aplicações Web, Mobile e APIs, com Selenium, Cucumber, RestAssured, Appium e Cypress, sempre com abordagem orientada a BDD e práticas Shift-Left, contribuindo desde as fases iniciais do desenvolvimento.
-- 🔁 **Ciclo de qualidade e CI/CD:** atuo em todo o ciclo, da definição de critérios de aceite à implementação de esteiras de CI/CD robustas com Jenkins, GitHub Actions e AWS CodePipeline.
-- 🛡️ **Testes regressivos:** implemento testes regressivos automatizados integrados às pipelines, garantindo mais confiabilidade, rastreabilidade e segurança nas entregas contínuas.
-- ⚡ **Performance e carga:** experiência sólida em testes não funcionais com K6 e JMeter, identificando gargalos, analisando métricas e apoiando decisões técnicas para melhorar o desempenho e a escalabilidade das aplicações.
-- 📋 **Relatórios e ferramentas:** relatórios com Allure, versionamento com Git e gestão de dependências com Maven.
-- 🤝 **Times ágeis:** forte atuação colaborativa, sempre orientado à entrega de valor real para o negócio.
-- 🤖 **IA no dia a dia:** uso IA (Gemini, Claude e GPT), com skills e agents, para alavancar e acelerar o desenvolvimento e a produtividade.
+- **Automação de testes:** forte experiência em aplicações Web, Mobile e APIs, com Selenium, Cucumber, RestAssured, Appium e Cypress, sempre com abordagem orientada a BDD e práticas Shift-Left, contribuindo desde as fases iniciais do desenvolvimento.
+- **Ciclo de qualidade e CI/CD:** atuo em todo o ciclo, da definição de critérios de aceite à implementação de esteiras de CI/CD robustas com Jenkins, GitHub Actions e AWS CodePipeline.
+- **Testes regressivos:** implemento testes regressivos automatizados integrados às pipelines, garantindo mais confiabilidade, rastreabilidade e segurança nas entregas contínuas.
+- **Performance e carga:** experiência sólida em testes não funcionais com K6 e JMeter, identificando gargalos, analisando métricas e apoiando decisões técnicas para melhorar o desempenho e a escalabilidade das aplicações.
+- **Relatórios e ferramentas:** relatórios com Allure, versionamento com Git e gestão de dependências com Maven.
+- **Times ágeis:** forte atuação colaborativa, sempre orientado à entrega de valor real para o negócio.
+- **IA no dia a dia:** uso IA (Gemini, Claude e GPT), com skills e agents, para alavancar e acelerar o desenvolvimento e a produtividade.
 
 <p align="left">
   <a href="https://github.com/frediroldan?tab=followers">
