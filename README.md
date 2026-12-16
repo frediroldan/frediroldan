@@ -81,6 +81,6 @@ Sou **Fredi Roldan**, profissional com sólida experiência em Tecnologia da Inf
 </p>
 
 <p>
-  <img alt="Contribuições no GitHub" width="96%"
+  <img alt="Contribuições no GitHub" width="97%"
     src="https://streak-stats.demolab.com/?user=frediroldan&theme=tokyonight&locale=pt_BR&card_width=880&card_height=200" />
 </p>
