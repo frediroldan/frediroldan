@@ -40,31 +40,31 @@ Sou **Fredi Roldan**, profissional com sólida experiência em Tecnologia da Inf
 ### Linguagens e Tecnologias
 
 <p align="left">
-  <img alt="Java" title="Java" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />&nbsp;
-  <img alt="JavaScript" title="JavaScript" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />&nbsp;
-  <img alt="Python" title="Python" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />&nbsp;
-  <img alt="Node.js" title="Node.js" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />&nbsp;
-  <img alt="HTML" title="HTML" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;
-  <img alt="CSS" title="CSS" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />&nbsp;
-  <img alt="Selenium" title="Selenium" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" />&nbsp;
-  <img alt="Cypress" title="Cypress" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" />&nbsp;
-  <img alt="Playwright" title="Playwright" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" />&nbsp;
-  <img alt="Appium" title="Appium" width="32" src="https://cdn.simpleicons.org/appium" />&nbsp;
-  <img alt="Cucumber" title="Cucumber" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cucumber/cucumber-plain.svg" />&nbsp;
-  <img alt="JUnit" title="JUnit" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" />&nbsp;
-  <img alt="Postman" title="Postman" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" />&nbsp;
-  <img alt="K6" title="K6" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/k6/k6-original.svg" />&nbsp;
+  <img alt="Java" title="Java" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />&nbsp;
+  <img alt="JavaScript" title="JavaScript" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />&nbsp;
+  <img alt="Python" title="Python" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />&nbsp;
+  <img alt="Node.js" title="Node.js" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />&nbsp;
+  <img alt="HTML" title="HTML" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;
+  <img alt="CSS" title="CSS" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />&nbsp;
+  <img alt="Selenium" title="Selenium" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" />&nbsp;
+  <img alt="Cypress" title="Cypress" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" />&nbsp;
+  <img alt="Playwright" title="Playwright" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" />&nbsp;
+  <img alt="Appium" title="Appium" width="26" src="https://cdn.simpleicons.org/appium" />&nbsp;
+  <img alt="Cucumber" title="Cucumber" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cucumber/cucumber-plain.svg" />&nbsp;
+  <img alt="JUnit" title="JUnit" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" />&nbsp;
+  <img alt="Postman" title="Postman" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" />&nbsp;
+  <img alt="K6" title="K6" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/k6/k6-original.svg" />&nbsp;
   <img alt="JMeter" title="JMeter" width="32" src="https://cdn.simpleicons.org/apachejmeter" />&nbsp;
-  <img alt="Jenkins" title="Jenkins" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" />&nbsp;
+  <img alt="Jenkins" title="Jenkins" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" />&nbsp;
   <img alt="GitHub Actions" title="GitHub Actions" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" />&nbsp;
-  <img alt="Git" title="Git" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" /><img alt="GitHub" title="GitHub" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" /></picture>&nbsp;
-  <img alt="Jira" title="Jira" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" />&nbsp;
-  <img alt="Confluence" title="Confluence" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/confluence/confluence-original.svg" />&nbsp;
-  <img alt="IntelliJ IDEA" title="IntelliJ IDEA" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" />&nbsp;
+  <img alt="Git" title="Git" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" /><img alt="GitHub" title="GitHub" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" /></picture>&nbsp;
+  <img alt="Jira" title="Jira" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" />&nbsp;
+  <img alt="Confluence" title="Confluence" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/confluence/confluence-original.svg" />&nbsp;
+  <img alt="IntelliJ IDEA" title="IntelliJ IDEA" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" />&nbsp;
   <img alt="Oracle" title="Oracle" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" />&nbsp;
-  <img alt="SQL Server" title="SQL Server" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />&nbsp;
-  <img alt="REST Assured" title="REST Assured" height="26" src="https://raw.githubusercontent.com/rest-assured/rest-assured/master/rest-assured-logo-green.png" />
+  <img alt="SQL Server" title="SQL Server" width="26" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />&nbsp;
+  <img alt="REST Assured" title="REST Assured" height="22" src="https://raw.githubusercontent.com/rest-assured/rest-assured/master/rest-assured-logo-green.png" />
 </p>
 
 <p align="left">
