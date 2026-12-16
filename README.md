@@ -73,8 +73,9 @@ Sou **Fredi Roldan**, profissional com sólida experiência em Tecnologia da Inf
 ### Estatísticas
 
 <p>
-  <img alt="Estatísticas do GitHub" width="48%"
+  <img alt="Estatísticas do GitHub" width="47%"
     src="https://github-readme-stats.vercel.app/api?username=frediroldan&show_icons=true&theme=tokyonight&locale=pt-br&card_width=437&line_height=20" />
-  <img alt="Linguagens mais usadas" width="48%"
+  &nbsp;&nbsp;&nbsp;
+  <img alt="Linguagens mais usadas" width="47%"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=frediroldan&theme=tokyonight&layout=compact&custom_title=Linguagens&langs_count=6&locale=pt-br&card_width=437" />
 </p>
