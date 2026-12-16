@@ -35,7 +35,7 @@ Sou **Fredi Roldan**, profissional com sólida experiência em Tecnologia da Inf
 
 ### No que estou trabalhando
 
-- 🧪 Frameworks de automação de testes web e de API.
+- Frameworks de automação de testes web, mobile (iOS/Android) e API.
 
 ### Linguagens e Tecnologias
 
